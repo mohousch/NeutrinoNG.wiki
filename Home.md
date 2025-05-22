@@ -1,4 +1,4 @@
-Welcome to the buildsystem wiki!
+Welcome to the NG buildsystem wiki!
 
 # how to build image: #
 
